@@ -3,6 +3,14 @@
 [![ci](https://github.com/musharna/heavy-run/actions/workflows/ci.yml/badge.svg)](https://github.com/musharna/heavy-run/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **No longer maintained (December 2026).** The memory cap is one systemd command, so you don't need this repo:
+>
+> ```bash
+> systemd-run --user --scope --same-dir -p MemoryMax=14G -p MemorySwapMax=4G -- <command>
+> ```
+>
+> What the script adds on top is a check before launch that the cap still leaves memory free, and a refusal when `systemd-run` is missing. The script keeps working as it is; it will get no further changes.
+
 Run a heavy command inside a **memory-capped systemd user scope**, so that when it blows past available RAM the kernel OOM-kills _the command_ — not your whole machine, and not (under WSL2) the entire Linux VM.
 
 ```bash
