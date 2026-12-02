@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Deprecated
+
+- No longer maintained. The README now opens with the one `systemd-run` command
+  that does the memory cap; the script keeps working as it is.
+
 ## [1.1.0] - 2026-09-17
 
 ### Changed
